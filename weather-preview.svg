@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 570" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Weather App interface illustration</title>
+  <desc id="desc">A weather lookup for Oujda showing clear conditions, temperature and a five-day forecast.</desc>
+  <defs>
+    <linearGradient id="sky" x1="58" y1="40" x2="697" y2="550" gradientUnits="userSpaceOnUse"><stop stop-color="#1C2628"/><stop offset="1" stop-color="#13191C"/></linearGradient>
+    <linearGradient id="sun" x1="510" y1="116" x2="603" y2="213" gradientUnits="userSpaceOnUse"><stop stop-color="#F3D9A7"/><stop offset="1" stop-color="#CE9561"/></linearGradient>
+    <clipPath id="crop"><rect x="40" y="34" width="700" height="502" rx="10"/></clipPath>
+  </defs>
+  <rect width="780" height="570" fill="#111719"/>
+  <rect x="22" y="16" width="736" height="538" rx="14" fill="#0E1214" stroke="#39464A"/>
+  <g clip-path="url(#crop)">
+    <rect x="40" y="34" width="700" height="502" fill="url(#sky)"/>
+    <circle cx="573" cy="164" r="82" fill="#D9AF7A" opacity=".08"/><circle cx="573" cy="164" r="55" fill="#D9AF7A" opacity=".075"/><circle cx="573" cy="164" r="39" fill="url(#sun)"/>
+    <path d="M40 412c90-45 170-1 258-35 87-34 127 14 207-14 79-28 155-17 235 22v151H40V412Z" fill="#192429" opacity=".58"/>
+    <path d="M40 453c95-33 182-9 280-28 94-19 145 13 220-1 74-14 132-4 200 20v92H40v-83Z" fill="#1B2A2D" opacity=".52"/>
+    <text x="78" y="84" fill="#F0F0EC" font-family="Arial,sans-serif" font-size="16" font-weight="500">Weather</text>
+    <text x="78" y="105" fill="#858E8D" font-family="Arial,sans-serif" font-size="9">A clearer view of today.</text>
+    <rect x="490" y="62" width="210" height="34" rx="17" fill="#222D30" stroke="#465154"/>
+    <circle cx="510" cy="78" r="5" stroke="#B0B7B3"/><path d="m514 82 4 4" stroke="#B0B7B3"/>
+    <text x="528" y="82" fill="#BBC2BE" font-family="Arial,sans-serif" font-size="10">Search a city</text>
+    <text x="78" y="161" fill="#A5AFAC" font-family="Arial,sans-serif" font-size="12">Thursday, November 12</text>
+    <text x="78" y="198" fill="#F0F0EA" font-family="Arial,sans-serif" font-size="26" font-weight="500">Oujda</text>
+    <text x="78" y="238" fill="#B5C1BB" font-family="Arial,sans-serif" font-size="11">Clear sky</text>
+    <text x="78" y="318" fill="#F5F2E9" font-family="Arial,sans-serif" font-size="86" font-weight="300" letter-spacing="-5">24°</text>
+    <text x="84" y="340" fill="#99A6A2" font-family="Arial,sans-serif" font-size="10">Feels like 23°</text>
+    <rect x="78" y="369" width="135" height="42" rx="4" fill="#202B2D" stroke="#394749"/>
+    <text x="91" y="385" fill="#818D89" font-family="Arial,sans-serif" font-size="8">HUMIDITY</text>
+    <text x="91" y="401" fill="#D8DEDA" font-family="Arial,sans-serif" font-size="11">38%</text>
+    <rect x="222" y="369" width="135" height="42" rx="4" fill="#202B2D" stroke="#394749"/>
+    <text x="235" y="385" fill="#818D89" font-family="Arial,sans-serif" font-size="8">WIND SPEED</text>
+    <text x="235" y="401" fill="#D8DEDA" font-family="Arial,sans-serif" font-size="11">12 km/h</text>
+    <rect x="78" y="435" width="624" height="81" rx="5" fill="#172022" stroke="#344144"/>
+    <text x="95" y="454" fill="#929E99" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">FIVE DAY OUTLOOK</text>
+    <path d="M202 465v40M323 465v40M444 465v40M565 465v40" stroke="#2A3638"/>
+    <g fill="#B2BDB8" font-family="Arial,sans-serif" font-size="8"><text x="98" y="481">FRI</text><text x="218" y="481">SAT</text><text x="339" y="481">SUN</text><text x="460" y="481">MON</text><text x="581" y="481">TUE</text></g>
+    <g fill="#E0E4DF" font-family="Arial,sans-serif" font-size="10"><text x="98" y="501">26°  16°</text><text x="218" y="501">24°  15°</text><text x="339" y="501">25°  14°</text><text x="460" y="501">23°  13°</text><text x="581" y="501">27°  17°</text></g>
+    <path d="M117 156h-39" stroke="#87948F" stroke-opacity=".25"/>
+    <circle cx="660" cy="125" r="1.5" fill="#D9D9CF"/><circle cx="694" cy="159" r="1" fill="#D9D9CF"/><circle cx="647" cy="201" r="1.2" fill="#D9D9CF"/><circle cx="714" cy="181" r=".9" fill="#D9D9CF"/><circle cx="467" cy="151" r="1" fill="#D9D9CF"/>
+  </g>
+</svg>

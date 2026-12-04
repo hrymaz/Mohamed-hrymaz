@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="description" content="Mohamed Hrymaz is an aspiring full stack developer in Morocco, learning by building useful, thoughtful web experiences.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohamed Hrymaz — Developer portfolio">
+    <meta property="og:description" content="Turning ideas into digital experiences through code and creativity.">
+    <title>Mohamed Hrymaz — Developer portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-inner shell">
+        <a class="wordmark" href="#home" aria-label="Mohamed Hrymaz — home">
+          <span class="wordmark-glyph" aria-hidden="true">mh<span>.</span></span>
+          <span class="wordmark-name">Mohamed Hrymaz</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#home" class="nav-link is-active">Home</a>
+          <a href="#about" class="nav-link">About me</a>
+          <a href="#technology" class="nav-link">Technologies</a>
+          <a href="#projects" class="nav-link">Selected projects</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#journey" class="nav-link">Learning journey</a>
+          <a href="#contact" class="nav-contact">Contact <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-layout shell">
+          <div class="hero-copy">
+            <p class="hero-location"><span class="signal-dot" aria-hidden="true"></span><span>Based in Morocco</span><span class="location-divider" aria-hidden="true"></span><span>Student at YouCode — UM6P</span></p>
+            <h1 id="hero-title"><span>Mohamed</span><span class="hero-last-name">Hrymaz<span class="title-period">.</span></span></h1>
+            <p class="hero-role">Aspiring Full Stack Developer</p>
+            <p class="hero-statement">Turning ideas into digital experiences through code and creativity.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#projects">Explore my work <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
+              <a class="text-link" href="#about">A little about me <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <div class="hero-art" role="img" aria-label="An interactive three-dimensional orbital study with a textured planet and fine orbit lines">
+            <div class="orbital-caption" aria-hidden="true"><span>Field study</span><span>01 / 03</span></div>
+            <svg class="orb-fallback" viewBox="0 0 560 560" role="presentation" aria-hidden="true">
+              <defs>
+                <radialGradient id="planetLight" cx="34%" cy="27%" r="70%"><stop offset="0" stop-color="#b8cdc9"/><stop offset=".3" stop-color="#536e69"/><stop offset=".78" stop-color="#1b2827"/><stop offset="1" stop-color="#0d1212"/></radialGradient>
+                <radialGradient id="planetShade" cx="45%" cy="38%" r="63%"><stop offset="0" stop-color="#b5c9c5" stop-opacity=".3"/><stop offset="1" stop-color="#0a0a0a" stop-opacity=".22"/></radialGradient>
+              </defs>
+              <ellipse class="fallback-orbit fallback-orbit-back" cx="280" cy="280" rx="206" ry="74" transform="rotate(-28 280 280)" fill="none" stroke="#91cabe" stroke-opacity=".32"/>
+              <ellipse class="fallback-orbit fallback-orbit-front" cx="280" cy="280" rx="206" ry="74" transform="rotate(34 280 280)" fill="none" stroke="#d9e5df" stroke-opacity=".2"/>
+              <ellipse cx="280" cy="280" rx="236" ry="236" fill="none" stroke="#fff" stroke-opacity=".08"/>
+              <circle cx="280" cy="280" r="126" fill="url(#planetLight)" stroke="#d4e7e2" stroke-opacity=".16"/>
+              <circle cx="280" cy="280" r="126" fill="url(#planetShade)"/>
+              <path d="M188 219c35 18 60-11 87-7s44 34 82 12M167 294c31-13 50 14 79 7s44-28 84-19M209 373c22-21 47 3 72-7s39-29 73-23" fill="none" stroke="#bfd9d3" stroke-opacity=".15" stroke-width="2"/>
+              <circle cx="94" cy="186" r="4" fill="#a6d4c9"/><circle cx="443" cy="362" r="3" fill="#e9e5d9"/><circle cx="377" cy="105" r="2" fill="#a6d4c9"/>
+            </svg>
+            <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="orbital-crosshair" aria-hidden="true"><span></span><span></span></div>
+            <div class="orbital-note" aria-hidden="true"><span class="note-line"></span><span>A world of<br>small details</span></div>
+            <p class="hero-art-caption">Small ideas, carefully made.</p>
+          </div>
+          <a class="hero-scroll" href="#about"><span class="scroll-rule" aria-hidden="true"></span><span>Scroll to explore</span><i data-lucide="arrow-down" aria-hidden="true"></i></a>
+          <div class="hero-index" aria-hidden="true">Independent practice&nbsp; / &nbsp;Web &amp; interface</div>
+        </div>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="section-rule shell" aria-hidden="true"></div>
+        <div class="about-grid shell">
+          <div class="section-aside" data-reveal>
+            <span class="section-index">About me</span>
+            <span class="aside-mark" aria-hidden="true">A.</span>
+          </div>
+          <div class="about-content" data-reveal>
+            <h2 class="display-heading" id="about-title">Curious by nature.<br><span>Learning by making.</span></h2>
+            <div class="about-lower">
+              <p class="about-lede">I’m Mohamed, an aspiring full stack developer in Morocco. I like taking an idea from a rough first sketch to something clear, useful and ready to explore.</p>
+              <div class="about-detail">
+                <p>Building projects is how I connect the dots: the structure underneath, the interaction on screen and the small decisions that make a tool feel considered. I’m growing my skills one project at a time.</p>
+                <a class="quiet-link" href="https://github.com/hrymaz" target="_blank" rel="noreferrer">Follow what I’m building <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="about-coordinates" aria-label="Personal details">
+              <div><span>Currently</span><strong>Student at YouCode — UM6P</strong></div>
+              <div><span>Based</span><strong>Morocco</strong></div>
+              <div><span>Working toward</span><strong>Full stack development</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="technology section-shell" id="technology" aria-labelledby="technology-title">
+        <div class="section-rule shell" aria-hidden="true"></div>
+        <div class="technology-layout shell">
+          <div class="section-aside" data-reveal>
+            <span class="section-index">Technologies</span>
+            <span class="aside-mark" aria-hidden="true">B.</span>
+          </div>
+          <div class="technology-main" data-reveal>
+            <div class="section-heading-row">
+              <div><h2 class="display-heading" id="technology-title">Tools for the<br><span>next good idea.</span></h2></div>
+              <p class="section-intro">A growing toolkit for building interfaces, working with data and learning how the web fits together.</p>
+            </div>
+            <div class="skill-group">
+              <h3>Languages &amp; structure</h3>
+              <ul class="skill-list" aria-label="Programming languages and markup">
+                <li class="skill-item" style="--skill-color:#F7DF1E"><span class="skill-logo" data-fallback="JS"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy"></span><span>JavaScript</span></li>
+                <li class="skill-item" style="--skill-color:#3776AB"><span class="skill-logo" data-fallback="Py"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy"></span><span>Python</span></li>
+                <li class="skill-item" style="--skill-color:#00ADD8"><span class="skill-logo" data-fallback="Go"><img src="https://cdn.simpleicons.org/go/00ADD8" alt="" loading="lazy"></span><span>Go</span></li>
+                <li class="skill-item" style="--skill-color:#E34F26"><span class="skill-logo" data-fallback="5"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy"></span><span>HTML5</span></li>
+                <li class="skill-item" style="--skill-color:#1572B6"><span class="skill-logo" data-fallback="3"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="" loading="lazy"></span><span>CSS3</span></li>
+              </ul>
+            </div>
+            <div class="skill-group skill-group-last">
+              <h3>Tools &amp; interfaces</h3>
+              <ul class="skill-list" aria-label="Development tools and APIs">
+                <li class="skill-item" style="--skill-color:#06B6D4"><span class="skill-logo" data-fallback="Tw"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" loading="lazy"></span><span>Tailwind CSS</span></li>
+                <li class="skill-item" style="--skill-color:#F05032"><span class="skill-logo" data-fallback="Git"><img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy"></span><span>Git</span></li>
+                <li class="skill-item" style="--skill-color:#ffffff"><span class="skill-logo" data-fallback="GH"><img src="https://cdn.simpleicons.org/github/ffffff" alt="" loading="lazy"></span><span>GitHub</span></li>
+                <li class="skill-item" style="--skill-color:#646CFF"><span class="skill-logo" data-fallback="V"><img src="https://cdn.simpleicons.org/vite/646CFF" alt="" loading="lazy"></span><span>Vite</span></li>
+                <li class="skill-item" style="--skill-color:#007ACC"><span class="skill-logo" data-fallback="VS"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt="" loading="lazy"></span><span>VS Code</span></li>
+                <li class="skill-item skill-item-generic"><span class="generic-mark" aria-hidden="true"><i data-lucide="arrow-left-right"></i></span><span>Axios</span></li>
+                <li class="skill-item skill-item-generic"><span class="generic-mark" aria-hidden="true"><i data-lucide="radio"></i></span><span>Fetch API</span></li>
+              </ul>
+            </div>
+            <p class="skill-note"><span class="signal-dot" aria-hidden="true"></span>Growing with every project — always something new to learn.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
+        <div class="section-rule shell" aria-hidden="true"></div>
+        <div class="projects-inner shell">
+          <div class="section-header" data-reveal>
+            <div><span class="section-index">Selected projects</span><h2 class="display-heading" id="projects-title">Useful things,<br><span>built to learn.</span></h2></div>
+            <p class="section-intro">A few projects that turn curiosity into something you can click, search and use.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-card-featured" data-reveal>
+              <a class="project-art project-art-flora" href="https://github.com/hrymaz/FloraDesk" target="_blank" rel="noreferrer" aria-label="Open FloraDesk source repository">
+                <img src="assets/images/floradesk-preview.svg" alt="Illustrative view of a dark plant inventory dashboard with stock overview, search and plant rows" loading="lazy" width="1000" height="630">
+                <span class="preview-tag">Interface illustration</span><span class="preview-open" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              </a>
+              <div class="project-info">
+                <div class="project-title-line"><h3>FloraDesk</h3><span class="project-year">Plant inventory</span></div>
+                <p>A plant inventory dashboard with searchable collections, sorting and a quick view of stock statistics.</p>
+                <ul class="project-tags" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="project-links"><a href="https://github.com/hrymaz/FloraDesk" target="_blank" rel="noreferrer">View repository <i data-lucide="arrow-up-right" aria-hidden="true"></i></a><span class="demo-note">Live demo not linked</span></div>
+              </div>
+            </article>
+            <article class="project-card project-card-weather" data-reveal>
+              <a class="project-art project-art-weather" href="https://github.com/hrymaz/-Weather-villes" target="_blank" rel="noreferrer" aria-label="Open Weather App source repository">
+                <img src="assets/images/weather-preview.svg" alt="Illustrative weather screen with a city search, current conditions and a five-day forecast" loading="lazy" width="780" height="570">
+                <span class="preview-tag">Interface illustration</span><span class="preview-open" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              </a>
+              <div class="project-info">
+                <div class="project-title-line"><h3>Weather App</h3><span class="project-year">Live conditions</span></div>
+                <p>Look up a city and see current weather and five-day forecasts, powered by Open-Meteo.</p>
+                <ul class="project-tags" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Open-Meteo</li></ul>
+                <div class="project-links"><a href="https://github.com/hrymaz/-Weather-villes" target="_blank" rel="noreferrer">View repository <i data-lucide="arrow-up-right" aria-hidden="true"></i></a><span class="demo-note">Live demo not linked</span></div>
+              </div>
+            </article>
+            <article class="project-card project-card-recipe" data-reveal>
+              <a class="project-art project-art-recipe" href="https://github.com/hrymaz/Axios-en-cuisine" target="_blank" rel="noreferrer" aria-label="Open RecipeBook source repository">
+                <img src="assets/images/recipebook-preview.svg" alt="Illustrative recipe browser with search, recipe cards and recipe details" loading="lazy" width="800" height="580">
+                <span class="preview-tag">Interface illustration</span><span class="preview-open" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              </a>
+              <div class="project-info">
+                <div class="project-title-line"><h3>RecipeBook</h3><span class="project-year">Recipe explorer</span></div>
+                <p>Explore and search recipes from DummyJSON, then add a recipe of your own.</p>
+                <ul class="project-tags" aria-label="Technologies used"><li>JavaScript</li><li>Axios</li><li>DummyJSON</li></ul>
+                <div class="project-links"><a href="https://github.com/hrymaz/Axios-en-cuisine" target="_blank" rel="noreferrer">View repository <i data-lucide="arrow-up-right" aria-hidden="true"></i></a><span class="demo-note">Live demo not linked</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="project-disclosure"><i data-lucide="info" aria-hidden="true"></i> The project previews are original illustrations based on the verified feature descriptions; they are not screenshots of the live apps.</p>
+        </div>
+      </section>
+
+      <section class="education section-shell" id="education" aria-labelledby="education-title">
+        <div class="section-rule shell" aria-hidden="true"></div>
+        <div class="education-layout shell">
+          <div class="section-aside" data-reveal><span class="section-index">Education</span><span class="aside-mark" aria-hidden="true">C.</span></div>
+          <div class="education-content" data-reveal>
+            <div class="education-icon" aria-hidden="true"><i data-lucide="graduation-cap"></i></div>
+            <div class="education-main">
+              <h2 class="display-heading" id="education-title">Growing at<br><span>YouCode — UM6P.</span></h2>
+              <p>I’m a student at YouCode — UM6P, building a foundation in development through hands-on work and steady practice.</p>
+              <div class="education-meta"><span>Morocco</span><span class="meta-separator" aria-hidden="true"></span><span>Web development</span><span class="meta-separator" aria-hidden="true"></span><span>In progress</span></div>
+            </div>
+            <div class="education-stamp" aria-hidden="true"><span>Learn</span><span>by</span><span>building</span><span class="stamp-dot">✳</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="journey section-shell" id="journey" aria-labelledby="journey-title">
+        <div class="section-rule shell" aria-hidden="true"></div>
+        <div class="journey-layout shell">
+          <div class="section-aside" data-reveal><span class="section-index">Learning journey</span><span class="aside-mark" aria-hidden="true">D.</span></div>
+          <div class="journey-main" data-reveal>
+            <div class="journey-intro"><h2 class="display-heading" id="journey-title">A practice in<br><span>progress.</span></h2><p>Not a finish line. A direction: keep making, notice what can be better, and take the next step.</p></div>
+            <div class="journey-steps">
+              <article class="journey-step"><span class="journey-point" aria-hidden="true"></span><span class="journey-step-label">Make the interface</span><h3>Structure &amp; style</h3><p>HTML, CSS and JavaScript for clear, responsive web experiences.</p></article>
+              <article class="journey-step"><span class="journey-point" aria-hidden="true"></span><span class="journey-step-label">Connect the pieces</span><h3>Data &amp; interaction</h3><p>Fetch, Axios and APIs for experiences with useful information behind them.</p></article>
+              <article class="journey-step"><span class="journey-point" aria-hidden="true"></span><span class="journey-step-label">Build good habits</span><h3>Tools &amp; craft</h3><p>Git, GitHub, Vite and thoughtful iteration from first draft to finished detail.</p></article>
+              <article class="journey-step journey-step-next"><span class="journey-point" aria-hidden="true"></span><span class="journey-step-label">Keep going</span><h3>Full stack foundations</h3><p>Deepen my understanding of Go, Python and how the parts connect.</p></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+        <div class="section-rule shell" aria-hidden="true"></div>
+        <div class="contact-layout shell" data-reveal>
+          <p class="contact-label"><span class="signal-dot" aria-hidden="true"></span> Contact</p>
+          <h2 class="display-heading" id="contact-title">Let’s make something<br><span>worth remembering.</span></h2>
+          <p class="contact-copy">Have a project, a question or an idea to explore? I’d be glad to hear from you.</p>
+          <div class="contact-actions">
+            <a class="button button-light contact-button" href="mailto:hrymazmohamed@gmail.com">Start a conversation <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a class="contact-social" href="https://www.linkedin.com/in/mohamed-hrymaz-41a2b1328/" target="_blank" rel="noreferrer"><span>LinkedIn</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <a class="contact-social" href="https://github.com/hrymaz" target="_blank" rel="noreferrer"><span>GitHub</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+          <button class="email-copy" type="button" data-copy-email="hrymazmohamed@gmail.com" aria-label="Copy email address">hrymazmohamed@gmail.com <i data-lucide="copy" aria-hidden="true"></i><span class="copy-feedback" aria-live="polite"></span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner shell">
+        <a class="footer-mark" href="#home" aria-label="Back to top">mh<span>.</span></a>
+        <p>Made with care in Morocco.</p>
+        <p class="footer-copyright">© <span id="current-year">2026</span> Mohamed Hrymaz</p>
+        <a class="back-to-top" href="#home">Back to top <i data-lucide="arrow-up" aria-hidden="true"></i></a>
+      </div>
+    </footer>
+    <noscript><p class="no-script">JavaScript is disabled. The page content and project links remain available; the orbital animation is an enhancement.</p></noscript>
+  </body>
+</html>

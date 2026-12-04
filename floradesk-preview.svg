@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 630" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">FloraDesk dashboard illustration</title>
+  <desc id="desc">A dark botanical inventory dashboard with stock counts, a small plant silhouette, filters and inventory rows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="96" y1="36" x2="867" y2="614" gradientUnits="userSpaceOnUse"><stop stop-color="#17201D"/><stop offset="1" stop-color="#111513"/></linearGradient>
+    <linearGradient id="leaf" x1="724" y1="77" x2="841" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#BDD4BC"/><stop offset="1" stop-color="#557566"/></linearGradient>
+    <linearGradient id="pot" x1="715" y1="296" x2="857" y2="424" gradientUnits="userSpaceOnUse"><stop stop-color="#756451"/><stop offset="1" stop-color="#42392E"/></linearGradient>
+    <clipPath id="clip"><rect x="88" y="52" width="824" height="526" rx="8"/></clipPath>
+  </defs>
+  <rect width="1000" height="630" fill="#121815"/>
+  <rect x="36" y="28" width="928" height="574" rx="10" fill="#0D110F" stroke="#38433D"/>
+  <g clip-path="url(#clip)">
+    <rect x="88" y="52" width="824" height="526" fill="url(#bg)"/>
+    <rect x="88" y="52" width="170" height="526" fill="#101512"/>
+    <path d="M116 88c14-24 39-26 52-5-1 17-21 31-43 26-8-6-11-13-9-21Z" fill="#9DBCA5" opacity=".9"/>
+    <path d="M127 107c9-10 19-17 31-23M127 105c-2-8-1-15 3-22" stroke="#122018" stroke-width="2"/>
+    <text x="176" y="104" fill="#E2E9E2" font-family="Arial,sans-serif" font-size="17" font-weight="600">FloraDesk</text>
+    <text x="114" y="158" fill="#77847B" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3">WORKSPACE</text>
+    <rect x="104" y="177" width="138" height="35" rx="4" fill="#27352D"/>
+    <rect x="116" y="188" width="13" height="13" rx="2" fill="#A9C4AC"/>
+    <text x="140" y="198" fill="#DCE6DD" font-family="Arial,sans-serif" font-size="11">Overview</text>
+    <circle cx="122" cy="240" r="6" stroke="#7C8D82"/>
+    <text x="140" y="244" fill="#89958C" font-family="Arial,sans-serif" font-size="11">Inventory</text>
+    <path d="M116 276h12m-6-6v12" stroke="#7C8D82" stroke-width="1.5"/>
+    <text x="140" y="280" fill="#89958C" font-family="Arial,sans-serif" font-size="11">Add plant</text>
+    <path d="M112 322h16m-8-8v16" stroke="#536057"/>
+    <text x="140" y="326" fill="#748078" font-family="Arial,sans-serif" font-size="10">Collection</text>
+    <circle cx="118" cy="359" r="4" fill="#99AE8E"/><text x="140" y="363" fill="#89958C" font-family="Arial,sans-serif" font-size="10">Indoor plants</text>
+    <circle cx="118" cy="389" r="4" fill="#C79D70"/><text x="140" y="393" fill="#89958C" font-family="Arial,sans-serif" font-size="10">Succulents</text>
+    <text x="288" y="95" fill="#E9EEE9" font-family="Arial,sans-serif" font-size="20" font-weight="500">Plant overview</text>
+    <text x="288" y="116" fill="#8A978D" font-family="Arial,sans-serif" font-size="10">A calm view of what’s growing in your collection.</text>
+    <rect x="762" y="78" width="121" height="31" rx="4" fill="#26362E" stroke="#455C4F"/>
+    <text x="783" y="98" fill="#C9D7CD" font-family="Arial,sans-serif" font-size="10">+ Add a plant</text>
+    <rect x="288" y="144" width="174" height="82" rx="5" fill="#18211C" stroke="#2F3A33"/>
+    <text x="306" y="169" fill="#96A49A" font-family="Arial,sans-serif" font-size="10">Plant varieties</text>
+    <text x="306" y="204" fill="#E7EAE4" font-family="Arial,sans-serif" font-size="24" font-weight="500">120</text>
+    <path d="M417 197c8-17 16-18 25-33" stroke="#78977D" stroke-width="2"/><circle cx="442" cy="163" r="3" fill="#9DBA9C"/>
+    <rect x="476" y="144" width="174" height="82" rx="5" fill="#18211C" stroke="#2F3A33"/>
+    <text x="494" y="169" fill="#96A49A" font-family="Arial,sans-serif" font-size="10">Units in stock</text>
+    <text x="494" y="204" fill="#E7EAE4" font-family="Arial,sans-serif" font-size="24" font-weight="500">3,385</text>
+    <path d="M596 199c9-7 13-21 25-24" stroke="#78977D" stroke-width="2"/><circle cx="621" cy="175" r="3" fill="#9DBA9C"/>
+    <rect x="664" y="144" width="219" height="82" rx="5" fill="#18211C" stroke="#2F3A33"/>
+    <text x="682" y="169" fill="#96A49A" font-family="Arial,sans-serif" font-size="10">Current stock value</text>
+    <text x="682" y="204" fill="#E7EAE4" font-family="Arial,sans-serif" font-size="24" font-weight="500">438,979 <tspan font-size="11" fill="#96A49A">DH</tspan></text>
+    <rect x="288" y="248" width="595" height="286" rx="5" fill="#141A16" stroke="#2D3730"/>
+    <text x="307" y="276" fill="#E1E7E0" font-family="Arial,sans-serif" font-size="12" font-weight="500">Recently added</text>
+    <text x="813" y="276" fill="#A1B8A3" font-family="Arial,sans-serif" font-size="9">View inventory  ↗</text>
+    <path d="M307 294h557" stroke="#2D3730"/>
+    <text x="354" y="317" fill="#69766D" font-family="Arial,sans-serif" font-size="8" letter-spacing=".8">PLANT</text>
+    <text x="631" y="317" fill="#69766D" font-family="Arial,sans-serif" font-size="8" letter-spacing=".8">CATEGORY</text>
+    <text x="728" y="317" fill="#69766D" font-family="Arial,sans-serif" font-size="8" letter-spacing=".8">UNITS</text>
+    <text x="808" y="317" fill="#69766D" font-family="Arial,sans-serif" font-size="8" letter-spacing=".8">STATUS</text>
+    <path d="M307 330h557M307 380h557M307 430h557M307 480h557" stroke="#262F29"/>
+    <g fill="#C9D4CA" font-family="Arial,sans-serif" font-size="10"><text x="354" y="360">Monstera deliciosa</text><text x="354" y="410">Ficus lyrata</text><text x="354" y="460">Echeveria elegans</text><text x="354" y="510">Zamioculcas zamiifolia</text></g>
+    <g fill="#7E8B80" font-family="Arial,sans-serif" font-size="8"><text x="354" y="373">Swiss cheese plant</text><text x="354" y="423">Fiddle-leaf fig</text><text x="354" y="473">Mexican snowball</text><text x="354" y="523">ZZ plant</text></g>
+    <g fill="#9BA79D" font-family="Arial,sans-serif" font-size="9"><text x="631" y="360">Tropical</text><text x="631" y="410">Indoor tree</text><text x="631" y="460">Succulent</text><text x="631" y="510">Indoor</text><text x="728" y="360">48</text><text x="728" y="410">16</text><text x="728" y="460">72</text><text x="728" y="510">22</text></g>
+    <rect x="801" y="347" width="46" height="19" rx="9" fill="#24372B"/><text x="811" y="360" fill="#A6CAA9" font-family="Arial,sans-serif" font-size="8">Healthy</text>
+    <rect x="801" y="397" width="46" height="19" rx="9" fill="#3A3323"/><text x="810" y="410" fill="#D6BA83" font-family="Arial,sans-serif" font-size="8">Low stock</text>
+    <rect x="801" y="447" width="46" height="19" rx="9" fill="#24372B"/><text x="811" y="460" fill="#A6CAA9" font-family="Arial,sans-serif" font-size="8">Healthy</text>
+    <rect x="801" y="497" width="46" height="19" rx="9" fill="#24372B"/><text x="811" y="510" fill="#A6CAA9" font-family="Arial,sans-serif" font-size="8">Healthy</text>
+    <path d="M799 211c-7-46-24-65-39-87-5-8-5-18 4-22 20 4 32 32 37 59-4-32 5-55 17-69 8-8 18-2 17 9-1 22-15 49-27 73 19-23 39-37 55-39 9-1 16 7 9 16-12 17-38 28-62 36 29-4 52-1 65 9 7 6 3 16-7 17-23 1-48-5-70-13Z" fill="url(#leaf)" opacity=".82"/>
+    <path d="M799 214c-3-31 7-72 20-103m-19 100c-12-30-31-53-45-70m45 70c12-26 35-48 54-60m-54 61c25-12 58-16 78-9" stroke="#A6C4AE" stroke-opacity=".4" stroke-width="1.3"/>
+    <path d="m756 215 86-3-11 60h-63l-12-57Z" fill="url(#pot)"/><path d="M751 213h95v11h-95z" fill="#8C765F"/><path d="M771 270h57" stroke="#AF9273" stroke-opacity=".36"/>
+    <text x="767" y="443" fill="#718176" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.2">GROW WITH INTENTION</text>
+  </g>
+</svg>
